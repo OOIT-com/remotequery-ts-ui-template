@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "websocket-driver": ">=0.8.1",
+    "http-proxy-middleware": "2.0.12",
     "@emotion/react": "^11.11.4",
     "@emotion/styled": "^11.11.5",
     "@fontsource/roboto": "^5.0.12",
@@ -43,6 +45,8 @@
     "zipcelx": "^1.6.2"
   },
   "devDependencies": {
+    "websocket-driver": ">=0.8.1",
+    "http-proxy-middleware": "2.0.12",
     "@testing-library/jest-dom": "^6.1.6",
     "@testing-library/react": "^14.1.2",
     "@testing-library/user-event": "^14.5.2",
